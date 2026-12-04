@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📖 Docs and troubleshooting
+    url: https://supabase-compress-before-upload.vercel.app/docs
+    about: How each kind of file is shrunk, the .gz files, upload errors. Most questions are answered here.
+  - name: 🔒 Report a security problem
+    url: https://github.com/LynxxAsli/Supabase-Compress-Before-Upload/security/advisories/new
+    about: Please report vulnerabilities privately, not as a public issue.

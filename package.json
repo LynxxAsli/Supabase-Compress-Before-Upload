@@ -1,0 +1,75 @@
+{
+  "name": "supabase-compress-before-upload",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Compress images and files before uploading to Supabase Storage: PNG/JPG to WebP, gzip for JSON/CSV, video with ffmpeg. Make the free plan's 1 GB last.",
+  "author": {
+    "name": "John Astley Acer",
+    "url": "https://github.com/LynxxAsli"
+  },
+  "license": "MIT",
+  "homepage": "https://supabase-compress-before-upload.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LynxxAsli/Supabase-Compress-Before-Upload.git"
+  },
+  "bugs": {
+    "url": "https://github.com/LynxxAsli/Supabase-Compress-Before-Upload/issues"
+  },
+  "keywords": [
+    "supabase",
+    "supabase-storage",
+    "image-compression",
+    "compress-image",
+    "compress-before-upload",
+    "webp",
+    "avif",
+    "gzip",
+    "file-upload",
+    "free-tier",
+    "storage-limit",
+    "react",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --noEmit",
+    "shrink": "node scripts/shrink.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource/manrope": "^5.3.0",
+    "@fontsource/sora": "^5.3.0",
+    "@radix-ui/react-label": "^2.1.17",
+    "@radix-ui/react-slot": "^1.5.0",
+    "@radix-ui/react-tabs": "^1.2.1",
+    "@supabase/supabase-js": "^2.120.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.86.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "sonner": "^2.0.8",
+    "tailwind-merge": "^3.7.3"
+  },
+  "optionalDependencies": {
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}
